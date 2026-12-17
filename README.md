@@ -1,5 +1,7 @@
 # agentic-task-router
 
+**Live demo:** https://agentic-task-router.onrender.com (interactive API docs: https://agentic-task-router.onrender.com/docs)
+
 **An agent you can put in front of money.** A LangGraph state machine with typed tool calling,
 hard budgets, structured output — and a deterministic policy engine that owns every write, so no
 model output can move a penny.
