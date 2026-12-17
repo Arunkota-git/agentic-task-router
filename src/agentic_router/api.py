@@ -20,9 +20,10 @@ _agent = Agent(get_settings())
 
 @app.get("/", include_in_schema=False)
 def root() -> RedirectResponse:
-        return RedirectResponse(url="/docs")
-    
-    @app.get("/healthz")
+    return RedirectResponse(url="/docs")
+
+
+@app.get("/healthz")
 def healthz() -> dict[str, Any]:
     settings = _agent.settings
     return {
